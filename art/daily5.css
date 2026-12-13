@@ -1,0 +1,31 @@
+#dailyStart,#daily5 button{background:linear-gradient(130deg,#233c57,#16263d);border:1px solid #507291;color:#eff7ff;border-radius:12px;min-height:46px;padding:10px 14px;font-size:15px;line-height:1.35;font-weight:750;box-shadow:none;white-space:normal}
+#dailyStart{display:flex;align-items:center;gap:12px;text-align:left;background:linear-gradient(120deg,#173f47,#132f43 65%,#204758);border-color:#4b9897}
+#dailyStart svg{width:28px;height:28px}
+#dailyStart span{flex:1;font-size:17px}#dailyStart small{display:block;font-size:12px;color:#c0e4e1}
+#dailyStart b{color:#9df4df}
+#daily5{justify-content:flex-start;z-index:45;padding:0 12px calc(24px + env(safe-area-inset-bottom));color:#c5d6eb;line-height:1.6;text-align:left;font-size:15px}
+#daily5 .d5-wrap{width:100%;max-width:520px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+#daily5 header{display:flex;align-items:center;justify-content:space-between;gap:5px;position:sticky;top:0;z-index:2;background:#101c32f7;padding:8px 0;border-bottom:1px solid #384c68}
+#daily5 header strong{font-size:18px;color:#ffe19b}
+#daily5 header span{font-size:13px;padding-right:6px}
+#daily5 .d5-box{border-radius:18px;border:1px solid #496080;background:linear-gradient(135deg,#1e3451,#101e35);padding:16px;max-width:none;overflow-wrap:anywhere;font-size:15px}
+#daily5 .d5-big{display:block;color:#fff1c9;font-size:21px;margin-bottom:6px}
+#daily5 .d5-row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #ffffff21;padding-top:9px;margin-top:9px}
+#daily5 .d5-row strong{color:#fff}
+#daily5 .d5-row span,#daily5 .d5-label{color:#84e3d0;font-weight:700;font-size:14px;flex:none}
+#daily5 .d5-gold{width:100%;background:linear-gradient(#ffedaf,#dfae5d);color:#291c09;border-color:#efc170;font-weight:900;font-size:17px;margin-top:14px}
+#daily5 .d5-track{display:flex;gap:6px}#daily5 .d5-track i{flex:1;height:6px;border-radius:12px;background:#384967}
+#daily5 .d5-track .ok{background:#68dcba}#daily5 .d5-track .again{background:#ffc66d}#daily5 .d5-track .now{background:#c9e2ff}
+#daily5 p{max-width:none;margin:8px 0 14px;color:#d4e0ee;text-align:left;line-height:1.55}
+#daily5 .d5-solution{font:750 22px/1.45 system-ui,sans-serif;color:white;margin:3px 0 9px}
+#daily5 mark{background:#194840;color:#9cffe3;border-radius:5px;padding:0 3px}
+#daily5 .d5-pass{border-color:#62c5ad}#daily5 .d5-learn{border-color:#dbb56b}
+#daily5 .d5-opts{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#daily5 .d5-opts button{text-align:left;min-height:54px;overflow-wrap:anywhere;padding:8px;font-size:17px}
+#daily5 .d5-opts small{color:#9cb6d1;font-size:12px}
+#daily5 input{display:block;width:100%;font-size:18px;padding:13px;border-radius:10px;color:white;background:#091628;border:1px solid #91aac8}
+#daily5 .d5-assist{display:flex;gap:10px;margin-top:10px}
+#daily5 .d5-assist button{flex:1;padding:6px}
+#daily5 .d5-hint{color:#ffe1a0;font-size:14px;margin-top:10px}
+#daily5 summary{cursor:pointer;color:#ffe1a0}
+@media(orientation:landscape) and (max-height:500px){#daily5 header{position:static}#daily5 .d5-wrap{max-width:690px;gap:6px}#daily5 .d5-box{padding:10px}}

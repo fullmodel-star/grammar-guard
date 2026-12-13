@@ -1,0 +1,49 @@
+#dungeon8 {
+  box-sizing:border-box;
+  margin:auto;
+  padding:0;
+  width:min(100%,520px);
+  max-width:100%;
+  max-height:96dvh;
+  border:1px solid #527288;
+  border-radius:20px;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  background:radial-gradient(ellipse at top left,#164858,transparent 54%),#0d1830;
+  color:#f7f4ea;
+  font:500 16px/1.5 system-ui,sans-serif;
+  text-align:left;
+  overflow-wrap:anywhere;
+}
+#dungeon8::backdrop{background:#030a19da}
+#dungeon8 header,#dungeon8 .d8-between{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#dungeon8 header{position:sticky;top:0;z-index:1;background:#0e1c33;padding:6px 12px;border-bottom:1px solid #52647c}
+#dungeon8 header strong{font-size:17px}
+#dungeon8 header span{width:42px;text-align:center;color:#ffd572}
+#dungeon8 canvas[data-chest]{float:right;position:static;width:56px;height:56px;pointer-events:none}
+#dungeon8 main{padding:10px clamp(10px,4vw,20px) max(18px,env(safe-area-inset-bottom))}
+#dungeon8 .d8-card{margin:12px 0;padding:15px;border-radius:16px;border:1px solid #557591;background:linear-gradient(135deg,#223853,#142137)}
+#dungeon8 .weekly{border-color:#d7af66;background:radial-gradient(ellipse at top right,#704a3c,transparent 65%),#272945}
+#dungeon8 .order{background:linear-gradient(135deg,#3d325a,#192742)}
+#dungeon8 h2{font-size:21px;line-height:1.35;margin:5px 0;color:#fff6dc}
+#dungeon8 p{margin:8px 0 12px;line-height:1.55}
+#dungeon8 small{display:block;font-size:14px;color:#b6e5f1}
+#dungeon8 b{font-size:15px;color:#ffdc89}
+#dungeon8 .d8-stem{padding:12px;border-radius:12px;background:#09192d;color:#fff;font-size:19px;line-height:1.45}
+#dungeon8 mark{background:none;color:#ffae99;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+#dungeon8 button{display:block;min-height:46px;padding:8px 13px;border:1px solid #7096af;border-radius:12px;background:#263f58;color:#fff;font:700 16px/1.3 system-ui,sans-serif;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation;cursor:pointer}
+#dungeon8 button:focus-visible{outline:3px solid #b6ffff;outline-offset:2px}
+#dungeon8 button:active{filter:brightness(1.18)}
+#dungeon8 header button{min-height:44px;border:0;background:none;font-size:15px;padding:6px}
+#dungeon8 .d8-main{width:100%;margin-top:12px;background:linear-gradient(#ffe5a0,#e9b651);border-color:#ffdf89;color:#2b2035}
+#dungeon8 .d8-main+button{width:100%;margin-top:8px}
+#dungeon8 .d8-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dungeon8 .d8-tiles{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+#dungeon8 .d8-tiles button{padding-inline:10px}
+@media(max-width:520px){
+  #dungeon8{max-height:100dvh;height:100dvh;border-radius:0;border:0}
+  #dungeon8 header{padding-top:max(6px,env(safe-area-inset-top))}
+}
+@media(max-height:510px){
+  #dungeon8 header{position:static}
+}

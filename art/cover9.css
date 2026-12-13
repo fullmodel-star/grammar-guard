@@ -1,0 +1,43 @@
+#sky9{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;background:none;box-shadow:none;border:0}
+#motion9{position:absolute;z-index:1;top:6px;left:6px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;box-shadow:none;color:#f8df9e}
+#motion9[hidden]{display:none}
+#motion9 svg{width:30px;height:30px;background:#06142bbc;border:1px solid #f3cf8566;border-radius:50%;padding:7px;fill:currentColor}
+#motion9[data-still=true] .pause9,#motion9:not([data-still=true]) .play9{display:none}
+#ovMenu .mn-title small{display:flex;align-items:center;justify-content:center;gap:9px;color:#ffeab3}
+#ovMenu .mn-title small::before,#ovMenu .mn-title small::after{content:"";width:clamp(16px,7vw,56px);height:5px;background:linear-gradient(90deg,transparent,#f5c361);clip-path:polygon(0 44%,85% 44%,92% 0,100% 50%,92% 100%,85% 56%,0 56%)}
+#ovMenu .mn-title small::after{transform:scaleX(-1)}
+#heroLinks{background:linear-gradient(transparent 49%,#02092569 67%,#040b21f7 100%)}
+#heroLinks button{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;padding:0 0 7px;text-shadow:0 2px 3px #000;font-size:clamp(12px,3.4vw,16px)}
+#heroLinks button i{position:absolute;bottom:39.7%;transform:translateY(50%);display:grid;place-items:center;color:var(--sig);width:clamp(23px,6.8vw,32px);aspect-ratio:1;border:1px solid;border-radius:50%;box-shadow:0 0 10px #020920;background:#041432db}
+#heroLinks button svg{width:70%;height:70%;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#heroLinks button span{padding:1px 0 4px;line-height:1.4;border:0}
+#heroLinks button span::after{content:"";display:inline-block;border:solid var(--sig);border-width:1.7px 1.7px 0 0;width:5px;height:5px;transform:rotate(45deg);margin-left:5px;vertical-align:2px}
+#heroLinks button::after{content:"";position:absolute;bottom:4px;width:82%;height:3px;background:linear-gradient(90deg,transparent,var(--sig),transparent)}
+#heroLinks button:hover i,#heroLinks button:focus-visible i{background:var(--sig);color:#0f1836;box-shadow:0 0 14px var(--sig)}
+#heroLinks button[data-active=true]::after{background:var(--sig);clip-path:polygon(0 50%,9% 0,91% 0,100% 50%,91% 100%,9% 100%)}
+#skillLab #labTabs button{grid-column:span 2;padding:5px 1px;font-size:clamp(12px,3.6vw,14px)}
+#skillLab #labTabs button:nth-child(6){border-color:#f3c477;color:#ffdc9a;background:#42304a}
+#skillLab #labTabs button:nth-child(6)[aria-pressed=true]{background:#ffdb93;color:#30203d}
+#skillLab #labTabs button:nth-child(6)::before{content:"Ⅲ "}
+#labStage{height:clamp(196px,40dvh,375px)}
+#labControls #labLine{line-height:1.48}
+#labControls #labTip{margin:8px 3px 2px}
+@media (orientation:landscape) and (max-height:520px){#labStage{height:auto}}
+@media (max-width:360px){#heroLinks button{padding-bottom:3px}#heroLinks button::after{bottom:2px}#labTabs button:nth-child(n+4)::before{content:""}}
+@media (orientation:landscape) and (max-height:440px){#heroLinks button i{width:20px}#heroLinks button{font-size:12px;padding-bottom:4px}}
+.gallery9{display:contents}
+#signature9{display:none}
+@media(min-width:900px),(orientation:landscape) and (max-height:500px){
+  .gallery9{display:block;min-width:0}
+  #signature9{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:16px 12px 14px;margin-top:8px;background:linear-gradient(90deg,#17254399,transparent);border:0;border-bottom:1px solid #435578;border-radius:0;box-shadow:none;text-align:left;font-size:15px;color:#eef4ff;white-space:normal}
+  #signature9 small{display:block;color:var(--sig);margin-bottom:5px;font-size:13px}
+  #signature9 span+span{color:var(--sig);font-size:14px;white-space:nowrap}
+  #signature9:hover,#signature9:focus-visible{background:#203050;border-color:var(--sig)}
+}
+@media(orientation:landscape) and (max-height:500px){
+  #ovMenu .gallery9{position:sticky;top:0}
+  #ovMenu .gallery9 .mn-hero{position:relative}
+  #signature9{margin-top:4px;padding:8px;font-size:13px}
+  #signature9 span+span{font-size:12px}
+}
+@media(orientation:landscape) and (max-height:310px){#signature9{display:none}}

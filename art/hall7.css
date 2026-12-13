@@ -1,0 +1,30 @@
+#hall7Menu{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#hall7Menu button,#hall7 button{border:1px solid #557191;background:#1b3350;color:#fff;min-height:44px;border-radius:12px;padding:9px 10px;font:600 15px/1.4 system-ui,sans-serif;white-space:normal;cursor:pointer}
+#hall7Menu button{background:linear-gradient(123deg,#463255,#21233f);border-color:#946b98;text-align:left;color:#ffdea7}
+#hall7Menu button+button{background:linear-gradient(123deg,#204058,#182641);border-color:#537e99;color:#abedff}
+#hall7Menu small,#hall7 small{display:block;font:500 12px/1.5 system-ui,sans-serif;color:#ccdcf0}
+#hall7Menu small{margin-top:2px}
+#hall7{padding:0;width:min(540px,96vw);max-width:96vw;max-height:92dvh;border:1px solid #6988a8;border-radius:20px;color:#f7faff;background:#101d34;overflow:auto;overscroll-behavior:contain;text-align:left;font:15px/1.55 system-ui,sans-serif}
+#hall7::backdrop{background:#040a19d9}
+#hall7 header{display:flex;align-items:center;justify-content:space-between;background:#162942;padding:8px 12px;position:sticky;top:0;z-index:1}
+#hall7 header button{background:none;border:0;min-width:44px}
+#hall7 header button:last-child{font-size:22px;padding:4px}
+#hall7 main{padding:14px 14px max(18px,env(safe-area-inset-bottom));outline:none}
+#hall7 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#hall7 nav button{padding:7px 2px}
+#hall7 nav button[aria-pressed=true]{border-color:#ffd58c;color:#ffe1ac;background:#493851}
+#hall7 section{margin:14px 0;padding:15px;border-radius:14px;background:linear-gradient(125deg,#443055,#252943);border:1px solid #775582}
+#hall7 .skill7 small,#hall7 .skill7 h2,#hall7 .seal7{color:#ffdf99}
+#hall7 h2{font-size:22px;line-height:1.4;overflow-wrap:anywhere;margin:6px 0}
+#hall7 h3{margin:16px 0 4px;font-size:16px}
+#hall7 p{color:#d4e2f2;font-size:14px;margin:5px 0}
+#hall7 .lesson7{width:100%;margin-top:7px;display:flex;align-items:center;justify-content:space-between;gap:7px;text-align:left}
+#hall7 .lesson7 small{flex-shrink:0;color:#a6e6e0}
+#hall7 .bond7{background:#143642;border-color:#347975}
+#hall7 .opts7{display:grid;gap:8px;margin:18px 0}
+#hall7 .opts7 button{font-size:17px;overflow-wrap:anywhere}
+#hall7 .opts7 button:disabled{opacity:.72;cursor:auto}
+#hall7 .opts7 .good7{border-color:#66e1ae;color:#baffd8;background:#15483c;opacity:1}
+#hall7 .opts7 .miss7{border-color:#faa392;background:#552937}
+#hall7 .feedback7 button{background:#ffd78c;color:#262039;width:100%;margin-top:12px}
+#hall7 button:focus-visible,#hall7Menu button:focus-visible{outline:3px solid #ffe5ab;outline-offset:1px}
